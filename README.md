@@ -1,4 +1,4 @@
-# Figma and FigJam Widget Samples
+#Figma and FigJam Widget Samples
 
 Widgets are custom, interactive objects you place in a [Figma](https://figma.com) or [FigJam](https://figma.com/figjam) file to extend functionality.
 
